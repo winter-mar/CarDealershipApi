@@ -1,0 +1,21 @@
+@CarDealershipApi_HostAddress = http://localhost:5131
+
+GET {{CarDealershipApi_HostAddress}}/api/cars
+Accept: application/json
+
+###
+
+GET {{CarDealershipApi_HostAddress}}/api/cars/1
+Accept: application/json
+
+###
+
+GET {{CarDealershipApi_HostAddress}}/api/dealers
+Accept: application/json
+
+###
+
+GET {{CarDealershipApi_HostAddress}}/api/dealers/1
+Accept: application/json
+
+###
