@@ -1,4 +1,4 @@
-# Web-technologies
+<img width="523" height="429" alt="Screenshot_2" src="https://github.com/user-attachments/assets/1296e5a6-13b4-4401-adc2-bd86d96f8c6c" /># Web-technologies
 **Studies project. 5 semestr.**
 **Winter Maria IVT-243**
 
@@ -170,7 +170,8 @@ CarDealershipApi/
   }
   ```
   Responses 400 Bad Request:
-  <img width="881" height="600" alt="Screenshot_20" src="https://github.com/user-attachments/assets/79a1ce7e-322f-44ed-924b-882a74f97a5b" />
+  <img width="582" height="386" alt="Screenshot_1" src="https://github.com/user-attachments/assets/a3f45a1a-639c-4dc5-bfbe-59f1dc2ea967" />
+
 
   * Создание автомобиля (успешное создание):
   ```
@@ -185,8 +186,7 @@ CarDealershipApi/
   }
   ```
   Responses 201 Created:
-  <img width="878" height="369" alt="Screenshot_21" src="https://github.com/user-attachments/assets/8a827609-eb19-4a7e-9c2d-7570628e5279" />
-
+  
   * Создание автомобиля со ссылкой на несуществующего диллера:
   ```
   {
@@ -200,7 +200,7 @@ CarDealershipApi/
   }
   ```
   Responses 400 Bad Request:
-  <img width="889" height="399" alt="Screenshot_22" src="https://github.com/user-attachments/assets/0cd6b7f0-80ba-4cd2-acf4-9cbaa8490544" />
+ 
   
   *Замена автомобиля
    ```
@@ -216,7 +216,8 @@ CarDealershipApi/
   }
   ```
   Responses 200 ОК с обновленным объектом:
-  <img width="892" height="385" alt="Screenshot_23" src="https://github.com/user-attachments/assets/90cac1bc-8c98-4d01-8a82-bef996bd11ae" />
+  
+
 
   *Замена несуществующего автомобиля:
    ```
@@ -232,14 +233,14 @@ CarDealershipApi/
   }
   ```
   Responses 400 Not Found:
-  <img width="882" height="355" alt="Screenshot_24" src="https://github.com/user-attachments/assets/a36ce49f-cf64-4874-bc57-f6c5e96ed993" />
+  
 
   *Удаление автомобиля (id: 61):
   Responses 204 No Content:
-  <img width="891" height="727" alt="Screenshot_26" src="https://github.com/user-attachments/assets/3a9484b0-51a4-48ac-a01a-7752f2135c6c" />
+
 
   При повторном удалении выдается ответ "404 Not Found":
-  <img width="870" height="871" alt="Screenshot_27" src="https://github.com/user-attachments/assets/0c891a9a-4a4d-4079-b68f-b432a31a5dd8" />
+  
 
   *Создание дилера:
   ```
@@ -257,15 +258,18 @@ CarDealershipApi/
 
   * Попытка удалить дилера с машинами:
   Responses 409 Error: Conflict:
-  <img width="872" height="558" alt="Screenshot_29" src="https://github.com/user-attachments/assets/b06aae04-33b3-4c0c-b078-a4fd5b588c2b" />
+  <img width="458" height="478" alt="Screenshot_4" src="https://github.com/user-attachments/assets/4de21f15-0c6d-4e99-87c7-e9b3d0745c19" />
 
-  * Удаление дилера без машины ("id": 39):
+
+  * Удаление дилера без машины ("id": 69):
   Responses 204 No Content:
-  <img width="888" height="402" alt="Screenshot_30" src="https://github.com/user-attachments/assets/c012d742-5456-4a6a-b64b-165879fe7829" />
-  При повторном удалении выдается ответ "404 Not Found":
-  <img width="892" height="448" alt="Screenshot_31" src="https://github.com/user-attachments/assets/5a8623ea-c23b-429c-81b6-25211b26618b" />
+  <img width="425" height="436" alt="Screenshot_2" src="https://github.com/user-attachments/assets/45edbdf0-eb86-4a6e-9597-137a1a287e50" />
 
-Запуск GitBash:
+  При повторном удалении выдается ответ "404 Not Found":
+  <img width="428" height="476" alt="Screenshot_3" src="https://github.com/user-attachments/assets/0f317391-6a3b-4af6-a256-3c34278864d5" />
+
+
+Запуск Powershell:
 ```
 dotnetn run
 ```
@@ -291,7 +295,8 @@ http://localhost:5131/swagger
    ```
    dotnet compose up --build
    ```
-   <img width="690" height="389" alt="Screenshot_4" src="https://github.com/user-attachments/assets/a054b345-1419-4c36-93aa-06716a41109c" />
+  <img width="690" height="389" alt="Screenshot_4" src="https://github.com/user-attachments/assets/3fcfe937-d565-4d05-a346-1aae0137418c" />
+
 
    Создана новая папка Events, в нее добавлен файлы CarEvents.cs, IEventPublisher.cs, RabbitMqEventPublisher.cs
   Также, в папку Repositories добавлен файл EventPublishingCarRepository.cs
@@ -303,7 +308,8 @@ http://localhost:5131/swagger
   ```
   Открылся Веб-интерфейс по ссылке: http://localhost:15672/#/
   логин/пароль: guest guest
-  <img width="944" height="484" alt="Screenshot_2" src="https://github.com/user-attachments/assets/4346d7e4-0dfa-43d2-b988-604941d58254" />  
+  <img width="944" height="484" alt="Screenshot_2" src="https://github.com/user-attachments/assets/38598a98-08b7-4d82-9ad9-254b263bc7c0" />
+
 
 3. Проверка по 6 пункту из лабораторной работы:
   Создаем 3 запроса
@@ -313,7 +319,8 @@ http://localhost:5131/swagger
     -H "Content-Type: application/json" \
     -d '{"firm":"Toyota","model":"Camry","year":2018,"power":178,"color":"Red","price":25000}  '
   ```
-  <img width="615" height="82" alt="Screenshot_5" src="https://github.com/user-attachments/assets/58e56200-2398-4946-a806-5c73d2df6329" />
+  <img width="615" height="82" alt="Screenshot_5" src="https://github.com/user-attachments/assets/c1e2e8bd-3367-49e4-b8f7-7361893ae75c" />
+
 
  * UPDATE, но id из ответа CREATE 
   ```
@@ -321,15 +328,28 @@ http://localhost:5131/swagger
     -H "Content-Type: application/json" \
     -d   '{"firm":"Toyota","model":"Camry","year":2019,"power":180,"color":"Blue","price":26000  }'
   ```
-  <img width="630" height="72" alt="Screenshot_6" src="https://github.com/user-attachments/assets/beb46365-6b4c-4f49-93cf-a25372a07744" />
+  <img width="630" height="72" alt="Screenshot_6" src="https://github.com/user-attachments/assets/469f9b05-bb70-4380-afda-664af4b2d68d" />
+
 
   * DELETE
   ```
     curl -X DELETE http://localhost:8080/api/cars/1
   ```
-  <img width="370" height="56" alt="Screenshot_7" src="https://github.com/user-attachments/assets/d7dc2da5-ae05-47a8-9ff2-2c7d0f1e55eb" />
+  <img width="370" height="56" alt="Screenshot_7" src="https://github.com/user-attachments/assets/1495e81f-3697-4241-b523-e1eed8157da2" />
 
 ## Lab 6 Разработка Web UI. JabaScript
+1. Создайте страницу и подключите к ней код на JavaScript.
+2. Реализуйте получение всех автомобилей и вывод каждого отдельным блоком.
+3. Реализуйте поиск автомобиля по идентификатору с отображением результата.
+4. Обработайте случай, когда автомобиль с указанным идентификатором не найден.
+5. Добавьте в блок каждого автомобиля кнопку изменения, отправляющую запрос
+методом PUT.
+6. Добавьте кнопку удаления, отправляющую запрос методом DELETE, и обновляйте список после удаления.
+7. Настройте доступ страницы к API одним из двух описанных способов и укажите в отчёте, каким именно.
+8. Оформите отчёт по требованиям из общей части методических указаний.
+
+## Решение лабораторной работы 
+
 
 
 ## Рабочие заметки 
