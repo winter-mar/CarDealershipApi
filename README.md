@@ -170,6 +170,7 @@ CarDealershipApi/
   }
   ```
   Responses 400 Bad Request:
+  
   <img width="582" height="386" alt="Screenshot_1" src="https://github.com/user-attachments/assets/a3f45a1a-639c-4dc5-bfbe-59f1dc2ea967" />
 
 
@@ -187,6 +188,9 @@ CarDealershipApi/
   ```
   Responses 201 Created:
   
+  <img width="371" height="301" alt="Screenshot_1" src="https://github.com/user-attachments/assets/0ea3427a-b9bc-4aea-92a2-73fff7eba93c" />
+
+  
   * Создание автомобиля со ссылкой на несуществующего диллера:
   ```
   {
@@ -200,7 +204,9 @@ CarDealershipApi/
   }
   ```
   Responses 400 Bad Request:
- 
+  
+ <img width="482" height="321" alt="Screenshot_5" src="https://github.com/user-attachments/assets/45e7524f-cb00-4766-bea1-83fededf7935" />
+
   
   *Замена автомобиля
    ```
@@ -216,9 +222,10 @@ CarDealershipApi/
   }
   ```
   Responses 200 ОК с обновленным объектом:
+
+  <img width="340" height="336" alt="Screenshot_7" src="https://github.com/user-attachments/assets/c9e408dd-f965-4150-8c91-9abb080221c4" />
+
   
-
-
   *Замена несуществующего автомобиля:
    ```
    {
@@ -233,15 +240,21 @@ CarDealershipApi/
   }
   ```
   Responses 400 Not Found:
-  
+
+  <img width="493" height="297" alt="Screenshot_6" src="https://github.com/user-attachments/assets/287e1014-b1f5-4c44-ad31-166b85e26d67" />
+
 
   *Удаление автомобиля (id: 61):
   Responses 204 No Content:
 
+  <img width="322" height="277" alt="Screenshot_1" src="https://github.com/user-attachments/assets/d873caa8-8624-43e6-9190-da47765c9fd8" />
+
 
   При повторном удалении выдается ответ "404 Not Found":
-  
 
+  <img width="494" height="350" alt="Screenshot_2" src="https://github.com/user-attachments/assets/679d8b90-4af8-445d-ba0b-d1c5198aded8" />
+
+  
   *Создание дилера:
   ```
   {
@@ -266,6 +279,7 @@ CarDealershipApi/
   <img width="425" height="436" alt="Screenshot_2" src="https://github.com/user-attachments/assets/45edbdf0-eb86-4a6e-9597-137a1a287e50" />
 
   При повторном удалении выдается ответ "404 Not Found":
+  
   <img width="428" height="476" alt="Screenshot_3" src="https://github.com/user-attachments/assets/0f317391-6a3b-4af6-a256-3c34278864d5" />
 
 
@@ -336,6 +350,48 @@ http://localhost:5131/swagger
     curl -X DELETE http://localhost:8080/api/cars/1
   ```
   <img width="370" height="56" alt="Screenshot_7" src="https://github.com/user-attachments/assets/1495e81f-3697-4241-b523-e1eed8157da2" />
+
+4. Директория проекта на данный момент
+``` 
+CarDealershipApi/
+├── Controllers/
+│   ├── CarsController.cs
+│   └── DealersController.cs
+├── data/
+│   └── car_dealership.db
+├── DTOs/
+│   ├── CarInput.cs
+│   └── DealerInput.cs
+├── Events/
+│   ├── CarEvent.cs
+│   ├── IEventPublisher.cs
+│   └── RabbitMqEventPublisher.cs
+├── json/
+│   ├── cars.json
+│   └── dillers.json
+├── Models/
+│   ├── Car.cs
+│   └── Dealer.cs
+├── Properties/
+│   ├── launchSettings.json
+├── Repositories/
+│   ├── CarRepository.cs
+│   ├── DealerRepository.cs
+│   ├── EventPublishingCarRepository.cs
+│   ├── ICarRepository.cs
+│   └── IDealerRepository.cs
+├── appsettings.json
+│   └── appsettings.Development.json
+├── CarDealershipApi.csproj
+├── CarDealershipApi.http
+├── db_relations.py
+├── db_setup.py
+├── docker-compose.yml
+├── Dockerfile
+├── main.py
+└── Program.cs
+```
+
 
 ## Lab 6 Разработка Web UI. JabaScript
 1. Создайте страницу и подключите к ней код на JavaScript.
