@@ -1,4 +1,4 @@
-<img width="523" height="429" alt="Screenshot_2" src="https://github.com/user-attachments/assets/1296e5a6-13b4-4401-adc2-bd86d96f8c6c" /># Web-technologies
+# Web-technologies
 **Studies project. 5 semestr.**
 **Winter Maria IVT-243**
 
